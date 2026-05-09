@@ -12,7 +12,7 @@
 <body>
     <!-- HEADER PART -->
     <header class="container">
-        <img src="Images/Hanging Lamp.png">
+        <img src="Images/Hanging Lamp.png" class="header-decoration">
         <div class="navbar">
             <div class="logo">Furnix.</div>
             <ul class="navlist">
@@ -54,7 +54,8 @@
         <section class="hero">
             <div class="content">
                 <h2 class="h2-heading gradient-txt">L'ameublement rend un foyer heureux </h2>
-                <p>Votre maison doit refléter votre per&shy;son&shy;na&shy;li&shy;té et rassembler ce que vous aimez, vous et votre famille.
+                <p>Votre maison doit refléter votre per&shy;son&shy;na&shy;li&shy;té et rassembler ce que vous aimez,
+                    vous et votre famille.
                 </p>
                 <button>En savoir plus</button>
             </div>
@@ -146,7 +147,9 @@
             <div class="wrapper p-b">
                 <h2 class="h2-heading brown-txt">Nouveautés</h2>
                 <p class="avg-para">
-                    Découvrez notre nouvelle collection, inspirée par l'harmonieuse fusion des espaces personnels et professionnels dans la vie moderne. Nos meubles polyvalents et élégants s'adaptent à tous les intérieurs, offrant à la fois élégance et fonctionnalité à votre intérieur.
+                    Découvrez notre nouvelle collection, inspirée par l'harmonieuse fusion des espaces personnels et
+                    professionnels dans la vie moderne. Nos meubles polyvalents et élégants s'adaptent à tous les
+                    intérieurs, offrant à la fois élégance et fonctionnalité à votre intérieur.
                 </p>
 
                 <div class="flex mt gap">
@@ -235,10 +238,9 @@
             <div class="wrapper p-b">
                 <h2 class="h2-heading">Vision nouvelle du design moderne</h2>
                 <p class="avg-para">
-                    Lorem(30) ipsum dolor sit amet consectetur adipisicing elit. Totam nostrum dolores debitis repellat
-                    odit
-                    dignissimos eius accusantium, consectetur voluptatibus asperiores similique mollitia alias quo culpa
-                    natus, quaerat illo. Natus, molestiae!
+                    Nous réinventons les espaces en alliant lignes épurées, matières nobles et équilibre visuel. Chaque
+                    pièce devient une expérience, pensée pour inspirer, apaiser et révéler la beauté d’un intérieur
+                    moderne.
                 </p>
                 <a href="#" class="btn golden-bg">Lire notre historique</a>
             </div>
@@ -443,6 +445,34 @@
             <p>&copy; 2025 copyright Furnix Homes. Powered by Fun Coding. </p>
         </div>
     </footer>
+
+    <!-- Footer de remerciements au concepteur et Copilote pour ses commentaires en anglais -->
+    <div id="thank-you-footer">
+        <span class="plume">🪶</span>
+        Remerciements à Fun Coding, le concepteur de ce tutoriel à consulter sur YouTube
+        <a href="https://www.youtube.com/watch?v=Z6sIsOR1snI&list=PLHb3BAHWVx-jH7kxrYIscXnRxjZMUsTZI&index=6&t=74s"
+            target="_blank">ici</a> et <a href="https://www.youtube.com/watch?v=i1icgQBfomw&t=3321s">ici</a>. — Chris
+        Blues —
+    </div>
+
+
+    <script>
+        // Détection du bas de page pour les remerciements au concepteur
+        window.addEventListener('scroll', () => {
+            const scrollPosition = window.scrollY + window.innerHeight;
+            const pageHeight = document.documentElement.scrollHeight;
+            const footer = document.getElementById('thank-you-footer');
+
+            if (scrollPosition >= pageHeight - 50) {
+                footer.classList.add('visible');
+            } else {
+                footer.classList.remove('visible');
+            }
+        });
+
+    </script>
+
+
 </body>
 
 </html>

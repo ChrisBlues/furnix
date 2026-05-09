@@ -210,12 +210,12 @@ img {
     position: relative;
 }
 
-.content h1 {
+/* .content h1 {
     color: var(--light-black);
     font-size: 3.3rem;
     line-height: 4.3rem;
     text-transform: none;
-}
+} */
 
 .content p {
     color: rgb(35, 35, 35);
@@ -309,7 +309,6 @@ img {
 .category-card .h5-heading{
     color: var(--white);
 }
-
 
 .simple-icon {
     font-size: 1.1rem;
@@ -467,6 +466,8 @@ small {
 
 .fix-section {
     background-image: url(Images/fix-bg.jpg);
+    background-position: center;
+    background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
     position: relative;
@@ -673,6 +674,7 @@ small {
 .copyright {
     padding-block: 2rem;
     background: #54463f;
+    margin-bottom: 3rem;
 }
 
 .copyright p {
@@ -681,29 +683,36 @@ small {
     text-align: center;
 }
 
+/* Remerciements au concepteur */
+#thank-you-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f8f8f8;
+  color: #333;
+  text-align: center;
+  padding: 15px;
+  font-size: 1rem;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: opacity 1s ease, transform 1s ease;
+  z-index: 1000;
+}
+
+#thank-you-footer.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#thank-you-footer a{
+    text-decoration: underline;
+}
 
 
 
 
 @media screen and (max-width: 680px) {
-    .h1-heading {
-        font-size: 5rem;
-    }
-
-    .big-para {
-        font-size: 1.5rem;
-    }
-
-    .hero-image {
-        width: 27rem;
-    }
-
-    .hero-section::before {
-        left: 0;
-        width: 18rem;
-        top: 100px;
-    }
-
     .h2-heading {
         font-size: 2.2rem;
     }
@@ -741,5 +750,81 @@ small {
 
     .avg-para {
         font-size: 0.95rem;
+    }
+}
+
+/* --- RESPONSIVE HERO SECTION --- */
+
+@media (max-width: 992px) {
+
+    .container img {
+        height: 12rem;
+        left: 20px;
+    }
+
+    .navbar {
+        width: 90%;
+    }
+
+    .hero {
+        flex-direction: column;
+        height: auto;
+        margin-top: 4rem;
+        gap: 3rem;
+    }
+
+    .hero .content {
+        margin-top: 2rem;
+        text-align: center;
+    }
+
+    .content h1 {
+        font-size: 2.4rem;
+        line-height: 3rem;
+    }
+
+    .content p {
+        max-width: 100%;
+        margin: 1.2rem auto;
+    }
+
+    .hero .cards {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+
+    .cards .card {
+        height: 18rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .container img {
+        height: 9rem;
+        left: 10px;
+    }
+
+    .navbar .navlist {
+        display: none; /* menu hamburger only */
+    }
+
+    .hero .cards {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .cards .card {
+        height: 14rem;
+    }
+
+    .content h1 {
+        font-size: 2rem;
+        line-height: 2.6rem;
+    }
+
+    .content button {
+        font-size: 1.1rem;
+        padding: 0.8rem 1.6rem;
     }
 }
